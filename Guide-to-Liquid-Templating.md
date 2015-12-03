@@ -1,0 +1,1 @@
+[Link to documentation](https://github.com/Shopify/liquid/wiki/Liquid-for-Designers). This is the documentation page for Liquid templating, which is used extensively in Jekyll.
