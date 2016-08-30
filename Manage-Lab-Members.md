@@ -1,6 +1,6 @@
 ## Add Member
 
-Take a picture of the new member consistent with the existing pictures.  The picture should be a head shot, cropped to 140x120 pixels and converted to greyscale.  The picture should be committed to `/assets/uploads/team/<firstname_lastname>.jpg`.  
+Take a picture of the new member consistent with the existing pictures.  The picture should be a head shot with a white background, cropped to 140x120 pixels and converted to greyscale.  The picture should be committed to `/assets/uploads/team/<firstname_lastname>.jpg`.  
 
 Copy the _team/2000-01-01-template.md to a new file dated with the approximate start date and full name of the member.  For example, if the new member is named Alice Doe and she started on Jan 3rd, 2017, her file would be named ```_team/2017-01-03-alice-doe.md```
 
