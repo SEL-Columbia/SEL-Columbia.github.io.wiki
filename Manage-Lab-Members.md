@@ -10,4 +10,6 @@ Copy the _team/2000-01-01-template.md to a new file dated with the approximate s
 
 Edit the contents to fill in the templated fields (including the reference to the picture added above) and body of the markdown as the members bio.  Change the status field from `nonhuman` to `current`.  
 
-Once committed, the new member should show up on the about page after a minute or so.  
+Once committed, the new member should show up on the about page after a minute or so. Test locally before committing.
+
+To move a team member to the alumni section edit their status field from `current` to `former`.
